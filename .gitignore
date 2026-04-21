@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+.jupyter_runtime/
+.ipynb_checkpoints/

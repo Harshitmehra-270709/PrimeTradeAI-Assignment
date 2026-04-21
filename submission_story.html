@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PrimeTrade.ai Assignment Story</title>
+  <style>
+    :root {
+      --bg: #f5efe6;
+      --panel: #fffaf3;
+      --ink: #1f2933;
+      --muted: #52606d;
+      --accent: #1b4332;
+      --accent-soft: #d8f3dc;
+      --warn: #d95d39;
+      --shadow: 0 18px 50px rgba(31, 41, 51, 0.12);
+      --radius: 22px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", "Trebuchet MS", sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at top left, rgba(217,93,57,0.12), transparent 25%),
+        radial-gradient(circle at top right, rgba(27,67,50,0.12), transparent 30%),
+        linear-gradient(180deg, #f8f4ec 0%, #f2eadf 100%);
+    }
+    .wrap {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 40px 24px 80px;
+    }
+    .hero {
+      background: linear-gradient(135deg, rgba(27,67,50,0.96), rgba(79,119,45,0.92));
+      color: white;
+      border-radius: 30px;
+      padding: 42px;
+      box-shadow: var(--shadow);
+    }
+    .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      font-size: 12px;
+      opacity: 0.8;
+    }
+    h1 {
+      margin: 10px 0 12px;
+      font-size: 44px;
+      line-height: 1.05;
+    }
+    .hero p {
+      max-width: 760px;
+      color: rgba(255,255,255,0.9);
+      font-size: 18px;
+      line-height: 1.7;
+    }
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 18px;
+      margin-top: 28px;
+    }
+    .metric {
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.16);
+      border-radius: 18px;
+      padding: 18px;
+      backdrop-filter: blur(8px);
+    }
+    .metric .label {
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      opacity: 0.8;
+    }
+    .metric .value {
+      font-size: 30px;
+      font-weight: 700;
+      margin-top: 8px;
+    }
+    .section {
+      margin-top: 28px;
+      background: var(--panel);
+      border-radius: var(--radius);
+      padding: 28px;
+      box-shadow: var(--shadow);
+    }
+    .section h2 {
+      margin: 0 0 10px;
+      font-size: 28px;
+    }
+    .lede {
+      color: var(--muted);
+      line-height: 1.7;
+      margin-bottom: 22px;
+    }
+    .story-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 20px;
+      padding: 20px;
+      border: 1px solid rgba(31,41,51,0.08);
+    }
+    .card h3 {
+      margin: 0 0 10px;
+      font-size: 21px;
+    }
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+    figure {
+      margin: 0;
+    }
+    .figure {
+      overflow: hidden;
+      border-radius: 20px;
+      background: white;
+      border: 1px solid rgba(31,41,51,0.08);
+      box-shadow: var(--shadow);
+    }
+    .figure img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .figure figcaption {
+      padding: 16px 18px 20px;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+    .figure-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 22px;
+    }
+    .takeaways {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+    }
+    .takeaway {
+      padding: 20px;
+      border-radius: 20px;
+      background: linear-gradient(180deg, #fff, #f9f6f0);
+      border-top: 5px solid var(--accent);
+    }
+    .takeaway strong {
+      display: block;
+      font-size: 18px;
+      margin-bottom: 8px;
+    }
+    @media (max-width: 820px) {
+      .figure-grid {
+        grid-template-columns: 1fr;
+      }
+      h1 {
+        font-size: 34px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <div class="eyebrow">PrimeTrade.ai candidate assignment</div>
+      <h1>Do traders behave differently when Bitcoin sentiment turns fearful or greedy?</h1>
+      <p>This submission pairs Hyperliquid trader history with the Bitcoin Fear &amp; Greed Index to show how market mood changes trade quality, direction selection, and account-level concentration. The focus is on strategy insight, not generic EDA.</p>
+      <div class="metrics">
+        <div class="metric">
+          <div class="label">Trades analyzed</div>
+          <div class="value">51,571</div>
+        </div>
+        <div class="metric">
+          <div class="label">Sentiment coverage</div>
+          <div class="value">100.0%</div>
+        </div>
+        <div class="metric">
+          <div class="label">Best regime</div>
+          <div class="value">Unknown</div>
+        </div>
+        <div class="metric">
+          <div class="label">Top 3 PnL share</div>
+          <div class="value">70.7%</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Data Story</h2>
+      <p class="lede">Greed regimes attracted more activity, but the strongest average payoff appeared during <strong>Unknown</strong>. That means crowd participation and edge did not move together.</p>
+      <div class="figure-grid">
+        <figure class="figure">
+          <img src="figures/01_trades_by_sentiment.png" alt="Trades by sentiment" />
+          <figcaption>Trade flow clusters in Greed and Extreme Greed, showing where market participation was most intense.</figcaption>
+        </figure>
+        <figure class="figure">
+          <img src="figures/02_avg_pnl_by_sentiment.png" alt="Average PnL by sentiment" />
+          <figcaption>Average closed PnL peaks in Extreme Fear, which suggests fear-heavy regimes created better per-trade opportunity than Greed.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>What Changes With Sentiment?</h2>
+      <div class="story-grid">
+        <div class="card">
+          <h3>Direction matters</h3>
+          <p>In Fear and Extreme Fear, BUY trades delivered much stronger average outcomes. In Extreme Greed, that flipped sharply and SELL trades dominated by roughly $232 per trade.</p>
+        </div>
+        <div class="card">
+          <h3>Edge is concentrated</h3>
+          <p>The strongest account, <code>0xb1231a4a2dd02f2276fa3c5e2a2f3436e6bfed23</code>, generated $2,002,126 across 12,516 trades. A small cluster of traders captured most of the total PnL.</p>
+        </div>
+        <div class="card">
+          <h3>Win rate can mislead</h3>
+          <p>The dataset shows that higher win rate does not automatically imply higher profitability. A few lower-hit-rate traders still produced outsized PnL through larger payoff asymmetry.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Visual Evidence</h2>
+      <div class="figure-grid">
+        <figure class="figure">
+          <img src="figures/03_buy_sell_gap_by_sentiment.png" alt="Buy sell gap by sentiment" />
+          <figcaption>Directional edge flips as sentiment changes. This is the cleanest strategy-level signal in the dataset.</figcaption>
+        </figure>
+        <figure class="figure">
+          <img src="figures/04_pnl_distribution_by_sentiment.png" alt="PnL distributions by sentiment" />
+          <figcaption>The full PnL distribution shifts with sentiment, confirming that regime effects are not driven by a single average alone.</figcaption>
+        </figure>
+        <figure class="figure">
+          <img src="figures/05_top_accounts_total_pnl.png" alt="Top accounts total pnl" />
+          <figcaption>Profit concentration is substantial. The top three accounts account for 70.7% of total closed PnL.</figcaption>
+        </figure>
+        <figure class="figure">
+          <img src="figures/07_account_heatmap.png" alt="Account heatmap" />
+          <figcaption>Account performance is regime-sensitive. Some traders are resilient across regimes, while others depend heavily on market mood.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Practical Takeaways</h2>
+      <div class="takeaways">
+        <div class="takeaway">
+          <strong>Play offense in fear, but selectively</strong>
+          Fear was not uniformly bad for traders. Long-biased positioning performed especially well in the most fearful periods.
+        </div>
+        <div class="takeaway">
+          <strong>Fade euphoria more carefully</strong>
+          Extreme Greed favored sell-side positioning, suggesting weaker edge in blindly chasing upside late in euphoric conditions.
+        </div>
+        <div class="takeaway">
+          <strong>Rank traders by payoff quality, not hit rate only</strong>
+          The best traders were not always the traders with the highest win rate. Average PnL and PnL stability matter more.
+        </div>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
